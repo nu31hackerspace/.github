@@ -1,4 +1,4 @@
-# NU 31 - Київський Hackerspace
+# NU31 - Київський Hackerspace
 
 Привіт! Ти на сторінці ГО "NU31 Hackerspace" - групи небайдужих до людей, які роблять інженерію в країні кращою.
 
@@ -17,7 +17,7 @@
 
 ---
 
-# NU 31 - Kyiv Hackerspace
+# NU31 - Kyiv Hackerspace
 
 Welcome. This is NU31 Hacker Space, an NGO that advances engineering in Ukraine.  
 
